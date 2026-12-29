@@ -9,6 +9,10 @@
 
 The launcher finds LIMBO in your Steam libraries, remembers the selected installation and checks the available OpenXR runtime before play. It can rediscover a game folder that has moved.
 
+[![LIMBO VR 16.4 launcher after an OpenXR simulation](assets/launcher.png)](assets/launcher.png)
+
+*LIMBO VR 16.4 launcher after an OpenXR simulation.*
+
 ### Getting started
 
 Start Steam and keep it signed in. Run the EXE, check the selected folder and choose **PLAY**. Use **CHANGE** or **Ctrl+O** to select the original `limbo.exe`. Keep the complete game installation in place.
